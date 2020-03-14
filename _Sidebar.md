@@ -1,5 +1,5 @@
 * [FAQ](FAQ)
-* [Where do I start?](Where-do-I-start)
+* [Where do I start?](https://github.com/csirtgadgets/cif-v5/wiki/Where-do-I-start)
   * [WDIS Feeds?](https://github.com/csirtgadgets/cif-v5/wiki/Where-do-I-start-Feeds)
   * [WDIS Integrations?](https://github.com/csirtgadgets/cif-v5/wiki/Where-do-I-start-with-Integrations)
   * [WDIS Confidence?](https://github.com/csirtgadgets/cif-v5/wiki/Where-do-I-start-Confidence)
