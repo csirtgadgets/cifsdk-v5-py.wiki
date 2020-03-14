@@ -35,9 +35,9 @@ These plugins are minimal and run out of the box
   ```
    
 ## API
-The REST API doc is now available via your local CIF instance using [Swagger](https://swagger.io/). Simply navigate to http://localhost:5000 using your browser to begin.
+The [https://github.com/csirtgadgets/cif-v5/wiki/REST-API](REST API) doc is now available via your local CIF instance using [Swagger](https://swagger.io/). Simply navigate to http://localhost:5000 using your browser to begin.
 
-![](https://user-images.githubusercontent.com/474878/41933210-388c8998-7951-11e8-8f4b-c27dd3857ffe.png)
+![](https://user-images.githubusercontent.com/474878/76662166-9aade500-6553-11ea-97b0-f10c5d7fced9.png)
 
 ### Search
   ```python
