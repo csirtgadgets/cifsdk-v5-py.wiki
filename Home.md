@@ -14,11 +14,6 @@ for i in search({'indicator': 'example.com'}):
 rv = submit({'indicator': 'example.com', 'tags': 'phishing', 'group': 'everyone'})
 ```
 
-# Supporting the Project
-Getting value from the project? Is it saving you time and money? Take out a small subscription to keep it going!
-
-[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_subscribeCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=DHC7MCB94KCGQ)
-
 # Installation
 ```bash
 $ sudo apt-get install -y python-dev python-pip
@@ -92,3 +87,6 @@ The REST API doc is now available via your local CIF instance using [Swagger](ht
   ret = cli.ping()
   print("roundtrip: %s ms" % ret)
   ```
+
+# Need Help?
+[Check out support!](https://csirtg.io/support)
