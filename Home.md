@@ -48,6 +48,7 @@ The [https://github.com/csirtgadgets/cif-v5/wiki/REST-API](REST API) doc is now 
   filters = {
     "indicator": "example.com",
     "confidence": 4,
+    "limit": 50
   }
 
   ret = cli.indicators_search(filters=filters)
